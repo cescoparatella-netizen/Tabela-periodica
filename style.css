@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+table { width: 100%;
+height: 100vh;
+margin: auto;
+}
+td {
+    width: 5%;
+    height: 8.3vh;
+    
+}
+h1 {
+    color: white;
+    text-align: center;
+  }
+  span {
+    color: white;
+  }
+  .Hidrogenio {
+    color: white;
+    text-align: center;
+  }
+  br {
+    color: white;
+  }
+
+  h1 {
+    color: white;
+    text-align: center;
+  }
+  span {
+    color: white;
+  }
+  .Gases-nobres {
+    color: white;
+    text-align: center;
+  }
+  br {
+    color: white;
+  }
+
+  .Metais-alcalinos {
+    color: white;
+    text-align: center;
+  }
+  br {
+    color: white;
+  }
+  .Metais-alcalinoterrosos {
+    color: white;
+    text-align: center;
+  }
+  br {
+    color: white;
+  }
+  .Semimetais {
+    color: white;
+    text-align: center;
+  }
+  br {
+    color: white;
+  }
+
+  .Ametais-reativos {
+    color: white;
+    text-align: center;
+  }
+  br {
+    color: white;
+  }
+
+  .Metais-pós-transiçãos {
+    color: white;
+    text-align: center;
+  }
+  br {
+    color: white;
+  }
+
+.Metais-transicao {
+    color: white;
+    text-align: center;
+  }
+  br {
+    color: white;
+  }
+
+.lantanideos {
+    color: white;
+    text-align: center;
+  }
+
+.actinideos{
+    color: white;
+    text-align: center;
+  }
+
+.Desconhecidos{
+    color: white;
+    text-align: center;
+  }
+
+h2 {
+    color: rgb(0, 0, 0);
+    text-align: center;
+  }
+
+.Hidrogenio{
+background-color: oklch(37.146% 0.13858 266.824);
+}
+.Metais-alcalinos{
+    background-color: rgb(32, 83, 66);
+    }
+    .Metais-alcalinoterrosos{
+        background-color: rgb(131, 42, 42);
+        }
+        .Metais-transicao{
+            background-color: rgb(114, 65, 146);
+            }
+                .Semimetais{
+                    background-color: rgb(117, 86, 18);
+                    }
+                    .Ametais-reativos{
+                        background-color: rgb(51, 79, 204);
+                    }
+                    .Gases-nobres{
+                        background-color: rgb(104, 29, 29);
+                    }
+                    .lantanideos{
+                        background-color: rgb(74, 80, 165);
+                    }
+                    .actinideos{
+                        background-color: rgb(85, 41, 15);
+                    }
+                    .Metais-pós-transiçãos{
+                        background-color: rgb(44, 100, 44);
+                    }
+                    .Metais-transicao{
+                        background-color: rgb(107, 75, 158);
+                    }
+                    .Desconhecidos{
+                        background-color: rgb(76, 76, 77);
+                    }
